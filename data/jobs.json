@@ -1,5 +1,50 @@
 [
  {
+  "id": "2027-summer-intern-ms-phd-waymo-planner-technology-machine-learning-en-at-waymo-a689c5",
+  "company": "Waymo",
+  "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology – Machine Learning Engineer",
+  "location": "Mountain View, CA",
+  "url": "https://infosecjobs.io/jobs/2027-summer-intern-ms-phd-waymo-planner-technology-machine-learning-en-at-waymo-a689c5",
+  "posted": "2026-12-07",
+  "closed": null
+ },
+ {
+  "id": "ai-scientist-intern-at-grvty-f76926",
+  "company": "GRVTY",
+  "title": "AI Scientist Intern",
+  "location": "Cambridge, MA",
+  "url": "https://infosecjobs.io/jobs/ai-scientist-intern-at-grvty-f76926",
+  "posted": "2026-12-07",
+  "closed": null
+ },
+ {
+  "id": "software-engineer-intern-ai-enablement-usa-at-pinterest-655aa4",
+  "company": "Pinterest",
+  "title": "Software Engineer Intern, AI Enablement (USA)",
+  "location": "San Francisco, CA +1 more",
+  "url": "https://infosecjobs.io/jobs/software-engineer-intern-ai-enablement-usa-at-pinterest-655aa4",
+  "posted": "2026-12-07",
+  "closed": null
+ },
+ {
+  "id": "data-governance-engineering-and-analytics-summer-2027-intern-at-icapital-8cc004",
+  "company": "iCapital",
+  "title": "Data Governance, Engineering and Analytics – Summer 2027 Intern",
+  "location": "New York, NY",
+  "url": "https://infosecjobs.io/jobs/data-governance-engineering-and-analytics-summer-2027-intern-at-icapital-8cc004",
+  "posted": "2026-12-07",
+  "closed": null
+ },
+ {
+  "id": "research-intern-inference-summer-2027-at-together-ai-cf5242",
+  "company": "Together AI",
+  "title": "Research Intern, Inference (Summer 2027)",
+  "location": "San Francisco",
+  "url": "https://infosecjobs.io/jobs/research-intern-inference-summer-2027-at-together-ai-cf5242",
+  "posted": "2026-12-07",
+  "closed": null
+ },
+ {
   "id": "ai-developer-intern-finance-at-terrapower-2b9a46",
   "company": "TerraPower",
   "title": "AI Developer Intern – Finance",
@@ -684,15 +729,6 @@
   "closed": null
  },
  {
-  "id": "ai-research-intern-at-oneapp-9be5a0",
-  "company": "OneApp",
-  "title": "AI Research Intern",
-  "location": "Remote (United States)",
-  "url": "https://infosecjobs.io/jobs/ai-research-intern-at-oneapp-9be5a0",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
   "id": "robotic-foundation-model-engineer-intern-human-at-neura-robotics-a3e9bc",
   "company": "NEURA Robotics",
   "title": "Robotic Foundation Model Engineer Intern (Human)",
@@ -1026,15 +1062,6 @@
   "closed": null
  },
  {
-  "id": "hardware-machine-learning-phd-research-internship-at-imc-trading-a4c8d5",
-  "company": "IMC Trading",
-  "title": "Hardware Machine Learning PhD Research Internship",
-  "location": "Chicago",
-  "url": "https://infosecjobs.io/jobs/hardware-machine-learning-phd-research-internship-at-imc-trading-a4c8d5",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
   "id": "deep-learning-research-intern-2027-sydney-at-imc-trading-3eceea",
   "company": "IMC Trading",
   "title": "Deep Learning Research Intern – 2027 – Sydney",
@@ -1188,15 +1215,6 @@
   "closed": null
  },
  {
-  "id": "fraud-disputes-intern-at-sezzle-82fd81",
-  "company": "Sezzle",
-  "title": "Fraud & Disputes Intern",
-  "location": "Peru +4 more",
-  "url": "https://infosecjobs.io/jobs/fraud-disputes-intern-at-sezzle-82fd81",
-  "posted": "2026-11-20",
-  "closed": null
- },
- {
   "id": "anti-cheat-engineering-intern-masters-phd-summer-2027-at-riot-games-45a178",
   "company": "Riot Games",
   "title": "Anti-Cheat Engineering Intern (Masters/PhD) – Summer 2027",
@@ -1258,5 +1276,32 @@
   "url": "https://infosecjobs.io/jobs/phd-intern-security-engineer-2027-at-figma-304f39",
   "posted": "2026-11-20",
   "closed": null
+ },
+ {
+  "id": "ai-research-intern-at-oneapp-9be5a0",
+  "company": "OneApp",
+  "title": "AI Research Intern",
+  "location": "Remote (United States)",
+  "url": "https://infosecjobs.io/jobs/ai-research-intern-at-oneapp-9be5a0",
+  "posted": "2026-11-21",
+  "closed": "2026-12-08"
+ },
+ {
+  "id": "hardware-machine-learning-phd-research-internship-at-imc-trading-a4c8d5",
+  "company": "IMC Trading",
+  "title": "Hardware Machine Learning PhD Research Internship",
+  "location": "Chicago",
+  "url": "https://infosecjobs.io/jobs/hardware-machine-learning-phd-research-internship-at-imc-trading-a4c8d5",
+  "posted": "2026-11-21",
+  "closed": "2026-12-08"
+ },
+ {
+  "id": "fraud-disputes-intern-at-sezzle-82fd81",
+  "company": "Sezzle",
+  "title": "Fraud & Disputes Intern",
+  "location": "Peru +4 more",
+  "url": "https://infosecjobs.io/jobs/fraud-disputes-intern-at-sezzle-82fd81",
+  "posted": "2026-11-20",
+  "closed": "2026-12-08"
  }
 ]
