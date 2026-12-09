@@ -1,5 +1,68 @@
 [
  {
+  "id": "2027-summer-intern-bs-ms-machine-learning-engineer-at-waymo-0a2ffe",
+  "company": "Waymo",
+  "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+  "location": "Mountain View, CA",
+  "url": "https://infosecjobs.io/jobs/2027-summer-intern-bs-ms-machine-learning-engineer-at-waymo-0a2ffe",
+  "posted": "2026-12-08",
+  "closed": null
+ },
+ {
+  "id": "intern-it-ai-engineering-summer-2027-at-lucid-motors-e446a1",
+  "company": "Lucid Motors",
+  "title": "Intern, IT AI Engineering, Summer 2027",
+  "location": "Newark, CA",
+  "url": "https://infosecjobs.io/jobs/intern-it-ai-engineering-summer-2027-at-lucid-motors-e446a1",
+  "posted": "2026-12-08",
+  "closed": null
+ },
+ {
+  "id": "intern-ai-strategy-and-governance-summer-2027-at-lucid-motors-f4d60c",
+  "company": "Lucid Motors",
+  "title": "Intern, AI Strategy and Governance, Summer 2027",
+  "location": "Newark, CA",
+  "url": "https://infosecjobs.io/jobs/intern-ai-strategy-and-governance-summer-2027-at-lucid-motors-f4d60c",
+  "posted": "2026-12-08",
+  "closed": null
+ },
+ {
+  "id": "information-security-analyst-intern-summer-2027-at-heartflow-433e5a",
+  "company": "Heartflow",
+  "title": "Information Security Analyst Intern (Summer 2027)",
+  "location": "San Francisco, CA",
+  "url": "https://infosecjobs.io/jobs/information-security-analyst-intern-summer-2027-at-heartflow-433e5a",
+  "posted": "2026-12-08",
+  "closed": null
+ },
+ {
+  "id": "vulnerability-management-engineering-intern-at-copart-dfc17b",
+  "company": "Copart",
+  "title": "Vulnerability Management Engineering Intern",
+  "location": "Dallas, TX – Headquarters",
+  "url": "https://infosecjobs.io/jobs/vulnerability-management-engineering-intern-at-copart-dfc17b",
+  "posted": "2026-12-08",
+  "closed": null
+ },
+ {
+  "id": "research-scientist-intern-reward-models-reinforcement-learning-at-wayve-9c34c5",
+  "company": "Wayve",
+  "title": "Research Scientist Intern – Reward Models & Reinforcement Learning",
+  "location": "London, United Kingdom",
+  "url": "https://infosecjobs.io/jobs/research-scientist-intern-reward-models-reinforcement-learning-at-wayve-9c34c5",
+  "posted": "2026-12-08",
+  "closed": null
+ },
+ {
+  "id": "2027-internship-data-scientist-at-qube-research-technologies-f73d36",
+  "company": "Qube Research & Technologies",
+  "title": "2027 – Internship, Data Scientist",
+  "location": "Hong Kong, Singapore",
+  "url": "https://infosecjobs.io/jobs/2027-internship-data-scientist-at-qube-research-technologies-f73d36",
+  "posted": "2026-12-08",
+  "closed": null
+ },
+ {
   "id": "2027-summer-intern-ms-phd-waymo-planner-technology-machine-learning-en-at-waymo-a689c5",
   "company": "Waymo",
   "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology – Machine Learning Engineer",
@@ -387,15 +450,6 @@
   "closed": null
  },
  {
-  "id": "2027-data-science-intern-at-schonfeld-30a8dc",
-  "company": "Schonfeld",
-  "title": "2027 Data Science Intern",
-  "location": "New York, NY",
-  "url": "https://infosecjobs.io/jobs/2027-data-science-intern-at-schonfeld-30a8dc",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
   "id": "2027-cybersecurity-operations-intern-at-schonfeld-faf516",
   "company": "Schonfeld",
   "title": "2027 Cybersecurity Operations Intern",
@@ -428,15 +482,6 @@
   "title": "2027 – Internship, Security Engineer",
   "location": "Hong Kong",
   "url": "https://infosecjobs.io/jobs/2027-internship-security-engineer-at-qube-research-technologies-a88587",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
-  "id": "security-engineering-intern-summer-2027-at-muon-space-bd5ce1",
-  "company": "Muon Space",
-  "title": "Security Engineering Intern (Summer 2027)",
-  "location": "Mountain View, CA",
-  "url": "https://infosecjobs.io/jobs/security-engineering-intern-summer-2027-at-muon-space-bd5ce1",
   "posted": "2026-11-21",
   "closed": null
  },
@@ -1276,6 +1321,24 @@
   "url": "https://infosecjobs.io/jobs/phd-intern-security-engineer-2027-at-figma-304f39",
   "posted": "2026-11-20",
   "closed": null
+ },
+ {
+  "id": "2027-data-science-intern-at-schonfeld-30a8dc",
+  "company": "Schonfeld",
+  "title": "2027 Data Science Intern",
+  "location": "New York, NY",
+  "url": "https://infosecjobs.io/jobs/2027-data-science-intern-at-schonfeld-30a8dc",
+  "posted": "2026-11-21",
+  "closed": "2026-12-09"
+ },
+ {
+  "id": "security-engineering-intern-summer-2027-at-muon-space-bd5ce1",
+  "company": "Muon Space",
+  "title": "Security Engineering Intern (Summer 2027)",
+  "location": "Mountain View, CA",
+  "url": "https://infosecjobs.io/jobs/security-engineering-intern-summer-2027-at-muon-space-bd5ce1",
+  "posted": "2026-11-21",
+  "closed": "2026-12-09"
  },
  {
   "id": "ai-research-intern-at-oneapp-9be5a0",
