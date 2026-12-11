@@ -1,5 +1,32 @@
 [
  {
+  "id": "intern-software-engineer-enterprise-ai-at-planet-f53836",
+  "company": "Planet",
+  "title": "Intern, Software Engineer – Enterprise AI",
+  "location": "San Francisco, CA",
+  "url": "https://infosecjobs.io/jobs/intern-software-engineer-enterprise-ai-at-planet-f53836",
+  "posted": "2026-12-11",
+  "closed": null
+ },
+ {
+  "id": "summernaut-program-ai-management-consulting-value-engineering-summer-i-at-celonis-92af30",
+  "company": "Celonis",
+  "title": "Summernaut Program – AI & Management Consulting (Value Engineering) Summer Intern",
+  "location": "New York, US, NY",
+  "url": "https://infosecjobs.io/jobs/summernaut-program-ai-management-consulting-value-engineering-summer-i-at-celonis-92af30",
+  "posted": "2026-12-10",
+  "closed": null
+ },
+ {
+  "id": "summer-2027-intern-devops-engineer-security-government-at-salesforce-65eb9d",
+  "company": "Salesforce",
+  "title": "Summer 2027 Intern – DevOps Engineer – Security & Government",
+  "location": "California – San Francisco +1 more",
+  "url": "https://infosecjobs.io/jobs/summer-2027-intern-devops-engineer-security-government-at-salesforce-65eb9d",
+  "posted": "2026-12-10",
+  "closed": null
+ },
+ {
   "id": "applied-ai-engineer-intern-sg-at-plaud-b7d39f",
   "company": "Plaud",
   "title": "Applied AI Engineer Intern SG",
@@ -279,30 +306,12 @@
   "closed": null
  },
  {
-  "id": "machine-learning-engineer-intern-radar-processing-at-harmattan-ai-cdf4b2",
-  "company": "Harmattan AI",
-  "title": "Machine Learning Engineer Intern – Radar Processing",
-  "location": "Paris",
-  "url": "https://infosecjobs.io/jobs/machine-learning-engineer-intern-radar-processing-at-harmattan-ai-cdf4b2",
-  "posted": "2026-12-04",
-  "closed": null
- },
- {
   "id": "data-scientist-intern-kyc-at-goto-group-32636d",
   "company": "GoTo Group",
   "title": "Data Scientist Intern – KYC",
   "location": "Jakarta",
   "url": "https://infosecjobs.io/jobs/data-scientist-intern-kyc-at-goto-group-32636d",
   "posted": "2026-12-04",
-  "closed": null
- },
- {
-  "id": "machine-learning-engineer-intern-agentic-drones-at-harmattan-ai-7f00b5",
-  "company": "Harmattan AI",
-  "title": "Machine Learning Engineer Intern – Agentic Drones",
-  "location": "Paris",
-  "url": "https://infosecjobs.io/jobs/machine-learning-engineer-intern-agentic-drones-at-harmattan-ai-7f00b5",
-  "posted": "2026-12-03",
   "closed": null
  },
  {
@@ -333,15 +342,6 @@
   "closed": null
  },
  {
-  "id": "information-security-intern-at-ensco-8f9748",
-  "company": "ENSCO",
-  "title": "Information Security Intern",
-  "location": "Melbourne, FL",
-  "url": "https://infosecjobs.io/jobs/information-security-intern-at-ensco-8f9748",
-  "posted": "2026-12-02",
-  "closed": null
- },
- {
   "id": "legal-intern-privacy-at-airbnb-6623c8",
   "company": "Airbnb",
   "title": "Legal Intern, Privacy",
@@ -351,11 +351,11 @@
   "closed": null
  },
  {
-  "id": "data-science-intern-summer-2027-at-gofundme-86d2df",
+  "id": "data-science-intern-masters-or-phd-summer-2027-at-gofundme-86d2df",
   "company": "GoFundMe",
-  "title": "Data Science Intern, Summer 2027",
+  "title": "Data Science Intern, Masters or PHD Summer 2027",
   "location": "San Francisco, CA",
-  "url": "https://infosecjobs.io/jobs/data-science-intern-summer-2027-at-gofundme-86d2df",
+  "url": "https://infosecjobs.io/jobs/data-science-intern-masters-or-phd-summer-2027-at-gofundme-86d2df",
   "posted": "2026-12-01",
   "closed": null
  },
@@ -500,15 +500,6 @@
   "title": "Cybersecurity Intern (Summer 2027)",
   "location": "State College, PA",
   "url": "https://infosecjobs.io/jobs/cybersecurity-intern-summer-2027-at-minitab-ee4208",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
-  "id": "2027-cybersecurity-summer-intern-at-gcm-grosvenor-9bef34",
-  "company": "GCM Grosvenor",
-  "title": "2027 Cybersecurity Summer Intern",
-  "location": "Chicago, IL",
-  "url": "https://infosecjobs.io/jobs/2027-cybersecurity-summer-intern-at-gcm-grosvenor-9bef34",
   "posted": "2026-11-21",
   "closed": null
  },
@@ -1411,6 +1402,51 @@
   "url": "https://infosecjobs.io/jobs/phd-intern-security-engineer-2027-at-figma-304f39",
   "posted": "2026-11-20",
   "closed": null
+ },
+ {
+  "id": "machine-learning-engineer-intern-radar-processing-at-harmattan-ai-cdf4b2",
+  "company": "Harmattan AI",
+  "title": "Machine Learning Engineer Intern – Radar Processing",
+  "location": "Paris",
+  "url": "https://infosecjobs.io/jobs/machine-learning-engineer-intern-radar-processing-at-harmattan-ai-cdf4b2",
+  "posted": "2026-12-04",
+  "closed": "2026-12-11"
+ },
+ {
+  "id": "machine-learning-engineer-intern-agentic-drones-at-harmattan-ai-7f00b5",
+  "company": "Harmattan AI",
+  "title": "Machine Learning Engineer Intern – Agentic Drones",
+  "location": "Paris",
+  "url": "https://infosecjobs.io/jobs/machine-learning-engineer-intern-agentic-drones-at-harmattan-ai-7f00b5",
+  "posted": "2026-12-03",
+  "closed": "2026-12-11"
+ },
+ {
+  "id": "information-security-intern-at-ensco-8f9748",
+  "company": "ENSCO",
+  "title": "Information Security Intern",
+  "location": "Melbourne, FL",
+  "url": "https://infosecjobs.io/jobs/information-security-intern-at-ensco-8f9748",
+  "posted": "2026-12-02",
+  "closed": "2026-12-11"
+ },
+ {
+  "id": "data-science-intern-summer-2027-at-gofundme-86d2df",
+  "company": "GoFundMe",
+  "title": "Data Science Intern, Summer 2027",
+  "location": "San Francisco, CA",
+  "url": "https://infosecjobs.io/jobs/data-science-intern-summer-2027-at-gofundme-86d2df",
+  "posted": "2026-12-01",
+  "closed": "2026-12-11"
+ },
+ {
+  "id": "2027-cybersecurity-summer-intern-at-gcm-grosvenor-9bef34",
+  "company": "GCM Grosvenor",
+  "title": "2027 Cybersecurity Summer Intern",
+  "location": "Chicago, IL",
+  "url": "https://infosecjobs.io/jobs/2027-cybersecurity-summer-intern-at-gcm-grosvenor-9bef34",
+  "posted": "2026-11-21",
+  "closed": "2026-12-11"
  },
  {
   "id": "ml-engineering-intern-llm-research-development-at-prosus-d2a023",
