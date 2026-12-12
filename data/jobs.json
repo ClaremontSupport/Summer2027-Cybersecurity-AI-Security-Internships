@@ -1,5 +1,59 @@
 [
  {
+  "id": "ai-research-intern-bs-ms-at-atoms-1445d5",
+  "company": "Atoms",
+  "title": "AI Research Intern (BS/MS)",
+  "location": "Mountain View, CA",
+  "url": "https://infosecjobs.io/jobs/ai-research-intern-bs-ms-at-atoms-1445d5",
+  "posted": "2026-12-11",
+  "closed": null
+ },
+ {
+  "id": "ai-research-intern-phd-at-atoms-c8b370",
+  "company": "Atoms",
+  "title": "AI Research Intern (PhD)",
+  "location": "San Francisco, CA",
+  "url": "https://infosecjobs.io/jobs/ai-research-intern-phd-at-atoms-c8b370",
+  "posted": "2026-12-11",
+  "closed": null
+ },
+ {
+  "id": "devsecops-and-cybersecurity-intern-cci-secret-clearance-eligible-at-blue-sky-innovators-d2170c",
+  "company": "Blue Sky Innovators",
+  "title": "DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible",
+  "location": "Reston, VA",
+  "url": "https://infosecjobs.io/jobs/devsecops-and-cybersecurity-intern-cci-secret-clearance-eligible-at-blue-sky-innovators-d2170c",
+  "posted": "2026-12-11",
+  "closed": null
+ },
+ {
+  "id": "rf-engineering-internship-defence-security-12-months-2027-start-at-cambridge-consultants-62ead0",
+  "company": "Cambridge Consultants",
+  "title": "RF Engineering Internship – Defence & Security – 12 months (2027 start)",
+  "location": "United Kingdom",
+  "url": "https://infosecjobs.io/jobs/rf-engineering-internship-defence-security-12-months-2027-start-at-cambridge-consultants-62ead0",
+  "posted": "2026-12-11",
+  "closed": null
+ },
+ {
+  "id": "soc-ai-cybersecurity-intern-at-saic-24cabf",
+  "company": "SAIC",
+  "title": "SOC AI Cybersecurity Intern",
+  "location": "United States",
+  "url": "https://infosecjobs.io/jobs/soc-ai-cybersecurity-intern-at-saic-24cabf",
+  "posted": "2026-12-11",
+  "closed": null
+ },
+ {
+  "id": "threat-analyst-intern-at-sophos-c01c21",
+  "company": "Sophos",
+  "title": "Threat Analyst Intern",
+  "location": "India",
+  "url": "https://infosecjobs.io/jobs/threat-analyst-intern-at-sophos-c01c21",
+  "posted": "2026-12-11",
+  "closed": null
+ },
+ {
   "id": "intern-software-engineer-enterprise-ai-at-planet-f53836",
   "company": "Planet",
   "title": "Intern, Software Engineer – Enterprise AI",
@@ -558,15 +612,6 @@
   "closed": null
  },
  {
-  "id": "summer-2027-ai-applied-research-intern-at-the-nuclear-company-c2e0ba",
-  "company": "The Nuclear Company",
-  "title": "Summer 2027 AI Applied Research Intern",
-  "location": "Washington, DC",
-  "url": "https://infosecjobs.io/jobs/summer-2027-ai-applied-research-intern-at-the-nuclear-company-c2e0ba",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
   "id": "2027-cybersecurity-operations-intern-at-schonfeld-faf516",
   "company": "Schonfeld",
   "title": "2027 Cybersecurity Operations Intern",
@@ -590,15 +635,6 @@
   "title": "2027 Launch Program: Data Science Intern – RVPR",
   "location": "San Juan, PR",
   "url": "https://infosecjobs.io/jobs/2027-launch-program-data-science-intern-rvpr-at-red-ventures-6fdc61",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
-  "id": "2027-internship-security-engineer-at-qube-research-technologies-a88587",
-  "company": "Qube Research & Technologies",
-  "title": "2027 – Internship, Security Engineer",
-  "location": "Hong Kong",
-  "url": "https://infosecjobs.io/jobs/2027-internship-security-engineer-at-qube-research-technologies-a88587",
   "posted": "2026-11-21",
   "closed": null
  },
@@ -693,15 +729,6 @@
   "closed": null
  },
  {
-  "id": "regulatory-compliance-privacy-intern-at-mom-s-meals-135ee4",
-  "company": "Mom's Meals",
-  "title": "Regulatory, Compliance & Privacy Intern",
-  "location": "Ankeny, IA",
-  "url": "https://infosecjobs.io/jobs/regulatory-compliance-privacy-intern-at-mom-s-meals-135ee4",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
   "id": "data-scientist-intern-summer-2027-at-zoox-7ef68e",
   "company": "Zoox",
   "title": "Data Scientist Intern [Summer 2027]",
@@ -734,15 +761,6 @@
   "title": "Summer 2027 Internship – Information Security Engineer",
   "location": "Los Angeles, CA",
   "url": "https://infosecjobs.io/jobs/summer-2027-internship-information-security-engineer-at-general-matter-ed1c9f",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
-  "id": "product-management-intern-ai-analytics-at-g-p-6ac632",
-  "company": "G-P",
-  "title": "Product Management Intern – AI & Analytics",
-  "location": "India (Remote-First)",
-  "url": "https://infosecjobs.io/jobs/product-management-intern-ai-analytics-at-g-p-6ac632",
   "posted": "2026-11-21",
   "closed": null
  },
@@ -824,24 +842,6 @@
   "title": "Intern, Product Intelligence Engineering (AI/ML)",
   "location": "US > Arizona > Phoenix",
   "url": "https://infosecjobs.io/jobs/intern-product-intelligence-engineering-ai-ml-at-asm-04969d",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
-  "id": "ai-research-intern-bs-ms-at-atoms-e62c72",
-  "company": "Atoms",
-  "title": "AI Research Intern (BS/MS)",
-  "location": "Mountain View, CA",
-  "url": "https://infosecjobs.io/jobs/ai-research-intern-bs-ms-at-atoms-e62c72",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
-  "id": "ai-research-intern-phd-at-atoms-5a1f70",
-  "company": "Atoms",
-  "title": "AI Research Intern (PhD)",
-  "location": "San Francisco, CA",
-  "url": "https://infosecjobs.io/jobs/ai-research-intern-phd-at-atoms-5a1f70",
   "posted": "2026-11-21",
   "closed": null
  },
@@ -1438,6 +1438,60 @@
   "url": "https://infosecjobs.io/jobs/data-science-intern-summer-2027-at-gofundme-86d2df",
   "posted": "2026-12-01",
   "closed": "2026-12-11"
+ },
+ {
+  "id": "summer-2027-ai-applied-research-intern-at-the-nuclear-company-c2e0ba",
+  "company": "The Nuclear Company",
+  "title": "Summer 2027 AI Applied Research Intern",
+  "location": "Washington, DC",
+  "url": "https://infosecjobs.io/jobs/summer-2027-ai-applied-research-intern-at-the-nuclear-company-c2e0ba",
+  "posted": "2026-11-21",
+  "closed": "2026-12-12"
+ },
+ {
+  "id": "2027-internship-security-engineer-at-qube-research-technologies-a88587",
+  "company": "Qube Research & Technologies",
+  "title": "2027 – Internship, Security Engineer",
+  "location": "Hong Kong",
+  "url": "https://infosecjobs.io/jobs/2027-internship-security-engineer-at-qube-research-technologies-a88587",
+  "posted": "2026-11-21",
+  "closed": "2026-12-12"
+ },
+ {
+  "id": "regulatory-compliance-privacy-intern-at-mom-s-meals-135ee4",
+  "company": "Mom's Meals",
+  "title": "Regulatory, Compliance & Privacy Intern",
+  "location": "Ankeny, IA",
+  "url": "https://infosecjobs.io/jobs/regulatory-compliance-privacy-intern-at-mom-s-meals-135ee4",
+  "posted": "2026-11-21",
+  "closed": "2026-12-12"
+ },
+ {
+  "id": "product-management-intern-ai-analytics-at-g-p-6ac632",
+  "company": "G-P",
+  "title": "Product Management Intern – AI & Analytics",
+  "location": "India (Remote-First)",
+  "url": "https://infosecjobs.io/jobs/product-management-intern-ai-analytics-at-g-p-6ac632",
+  "posted": "2026-11-21",
+  "closed": "2026-12-12"
+ },
+ {
+  "id": "ai-research-intern-bs-ms-at-atoms-e62c72",
+  "company": "Atoms",
+  "title": "AI Research Intern (BS/MS)",
+  "location": "Mountain View, CA",
+  "url": "https://infosecjobs.io/jobs/ai-research-intern-bs-ms-at-atoms-e62c72",
+  "posted": "2026-11-21",
+  "closed": "2026-12-12"
+ },
+ {
+  "id": "ai-research-intern-phd-at-atoms-5a1f70",
+  "company": "Atoms",
+  "title": "AI Research Intern (PhD)",
+  "location": "San Francisco, CA",
+  "url": "https://infosecjobs.io/jobs/ai-research-intern-phd-at-atoms-5a1f70",
+  "posted": "2026-11-21",
+  "closed": "2026-12-12"
  },
  {
   "id": "2027-cybersecurity-summer-intern-at-gcm-grosvenor-9bef34",
