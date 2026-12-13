@@ -45,24 +45,6 @@
   "closed": null
  },
  {
-  "id": "threat-analyst-intern-at-sophos-c01c21",
-  "company": "Sophos",
-  "title": "Threat Analyst Intern",
-  "location": "India",
-  "url": "https://infosecjobs.io/jobs/threat-analyst-intern-at-sophos-c01c21",
-  "posted": "2026-12-11",
-  "closed": null
- },
- {
-  "id": "intern-software-engineer-enterprise-ai-at-planet-f53836",
-  "company": "Planet",
-  "title": "Intern, Software Engineer – Enterprise AI",
-  "location": "San Francisco, CA",
-  "url": "https://infosecjobs.io/jobs/intern-software-engineer-enterprise-ai-at-planet-f53836",
-  "posted": "2026-12-11",
-  "closed": null
- },
- {
   "id": "summernaut-program-ai-management-consulting-value-engineering-summer-i-at-celonis-92af30",
   "company": "Celonis",
   "title": "Summernaut Program – AI & Management Consulting (Value Engineering) Summer Intern",
@@ -1404,6 +1386,24 @@
   "closed": null
  },
  {
+  "id": "threat-analyst-intern-at-sophos-c01c21",
+  "company": "Sophos",
+  "title": "Threat Analyst Intern",
+  "location": "India",
+  "url": "https://infosecjobs.io/jobs/threat-analyst-intern-at-sophos-c01c21",
+  "posted": "2026-12-11",
+  "closed": "2026-12-13"
+ },
+ {
+  "id": "intern-software-engineer-enterprise-ai-at-planet-f53836",
+  "company": "Planet",
+  "title": "Intern, Software Engineer – Enterprise AI",
+  "location": "San Francisco, CA",
+  "url": "https://infosecjobs.io/jobs/intern-software-engineer-enterprise-ai-at-planet-f53836",
+  "posted": "2026-12-11",
+  "closed": "2026-12-13"
+ },
+ {
   "id": "machine-learning-engineer-intern-radar-processing-at-harmattan-ai-cdf4b2",
   "company": "Harmattan AI",
   "title": "Machine Learning Engineer Intern – Radar Processing",
@@ -1548,24 +1548,6 @@
   "closed": "2026-12-09"
  },
  {
-  "id": "ai-research-intern-at-oneapp-9be5a0",
-  "company": "OneApp",
-  "title": "AI Research Intern",
-  "location": "Remote (United States)",
-  "url": "https://infosecjobs.io/jobs/ai-research-intern-at-oneapp-9be5a0",
-  "posted": "2026-11-21",
-  "closed": "2026-12-08"
- },
- {
-  "id": "hardware-machine-learning-phd-research-internship-at-imc-trading-a4c8d5",
-  "company": "IMC Trading",
-  "title": "Hardware Machine Learning PhD Research Internship",
-  "location": "Chicago",
-  "url": "https://infosecjobs.io/jobs/hardware-machine-learning-phd-research-internship-at-imc-trading-a4c8d5",
-  "posted": "2026-11-21",
-  "closed": "2026-12-08"
- },
- {
   "id": "fraud-operations-intern-at-sezzle-28905b",
   "company": "Sezzle",
   "title": "Fraud Operations Intern",
@@ -1591,14 +1573,5 @@
   "url": "https://infosecjobs.io/jobs/product-security-engineering-intern-summer-2027-at-lucid-motors-07b8bb",
   "posted": "2026-11-20",
   "closed": "2026-12-10"
- },
- {
-  "id": "fraud-disputes-intern-at-sezzle-82fd81",
-  "company": "Sezzle",
-  "title": "Fraud & Disputes Intern",
-  "location": "Peru +4 more",
-  "url": "https://infosecjobs.io/jobs/fraud-disputes-intern-at-sezzle-82fd81",
-  "posted": "2026-11-20",
-  "closed": "2026-12-08"
  }
 ]

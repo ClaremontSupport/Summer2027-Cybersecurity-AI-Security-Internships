@@ -4,7 +4,7 @@ Cybersecurity and AI security internships and co-ops for summer 2027, updated ev
 
 Looking for full-time jobs out of school? See [New Grad 2027 Cybersecurity and AI Security Jobs](https://github.com/ClaremontSupport/New-Grad-2027-Cybersecurity-AI-Security).
 
-Last updated Dec 12, 2026.
+Last updated Dec 13, 2026.
 
 | Company | Job | Location | Apply | Date posted |
 | --- | --- | --- | --- | --- |
@@ -13,8 +13,6 @@ Last updated Dec 12, 2026.
 | Blue Sky Innovators | DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible | Reston, VA | [Apply](https://infosecjobs.io/jobs/devsecops-and-cybersecurity-intern-cci-secret-clearance-eligible-at-blue-sky-innovators-d2170c?utm_source=github&utm_medium=list&utm_campaign=internships) | Dec 11 |
 | Cambridge Consultants | RF Engineering Internship – Defence \& Security – 12 months \(2027 start\) | United Kingdom | [Apply](https://infosecjobs.io/jobs/rf-engineering-internship-defence-security-12-months-2027-start-at-cambridge-consultants-62ead0?utm_source=github&utm_medium=list&utm_campaign=internships) | Dec 11 |
 | SAIC | SOC AI Cybersecurity Intern | United States | [Apply](https://infosecjobs.io/jobs/soc-ai-cybersecurity-intern-at-saic-24cabf?utm_source=github&utm_medium=list&utm_campaign=internships) | Dec 11 |
-| Sophos | Threat Analyst Intern | India | [Apply](https://infosecjobs.io/jobs/threat-analyst-intern-at-sophos-c01c21?utm_source=github&utm_medium=list&utm_campaign=internships) | Dec 11 |
-| Planet | Intern, Software Engineer – Enterprise AI | San Francisco, CA | [Apply](https://infosecjobs.io/jobs/intern-software-engineer-enterprise-ai-at-planet-f53836?utm_source=github&utm_medium=list&utm_campaign=internships) | Dec 11 |
 | Celonis | Summernaut Program – AI \& Management Consulting \(Value Engineering\) Summer Intern | New York, US, NY | [Apply](https://infosecjobs.io/jobs/summernaut-program-ai-management-consulting-value-engineering-summer-i-at-celonis-92af30?utm_source=github&utm_medium=list&utm_campaign=internships) | Dec 10 |
 | Salesforce | Summer 2027 Intern – DevOps Engineer – Security \& Government | California – San Francisco \+1 more | [Apply](https://infosecjobs.io/jobs/summer-2027-intern-devops-engineer-security-government-at-salesforce-65eb9d?utm_source=github&utm_medium=list&utm_campaign=internships) | Dec 10 |
 | Plaud | Applied AI Engineer Intern SG | Singapore | [Apply](https://infosecjobs.io/jobs/applied-ai-engineer-intern-sg-at-plaud-b7d39f?utm_source=github&utm_medium=list&utm_campaign=internships) | Dec 9 |
@@ -164,6 +162,8 @@ Last updated Dec 12, 2026.
 | Coinbase | Internal Audit Analytics Intern | Hybrid – New York, NY | [Apply](https://infosecjobs.io/jobs/internal-audit-analytics-intern-at-coinbase-1fd13b?utm_source=github&utm_medium=list&utm_campaign=internships) | Nov 20 |
 | Coinbase | Internal Audit Intern | Hybrid – New York, NY | [Apply](https://infosecjobs.io/jobs/internal-audit-intern-at-coinbase-9c1ba8?utm_source=github&utm_medium=list&utm_campaign=internships) | Nov 20 |
 | Figma | PhD Intern, Security Engineer \(2027\) | San Francisco, CA \+1 more | [Apply](https://infosecjobs.io/jobs/phd-intern-security-engineer-2027-at-figma-304f39?utm_source=github&utm_medium=list&utm_campaign=internships) | Nov 20 |
+| Sophos | ~~Threat Analyst Intern~~ | India | Closed | Dec 11 |
+| Planet | ~~Intern, Software Engineer – Enterprise AI~~ | San Francisco, CA | Closed | Dec 11 |
 | Harmattan AI | ~~Machine Learning Engineer Intern – Radar Processing~~ | Paris | Closed | Dec 4 |
 | Harmattan AI | ~~Machine Learning Engineer Intern – Agentic Drones~~ | Paris | Closed | Dec 3 |
 | ENSCO | ~~Information Security Intern~~ | Melbourne, FL | Closed | Dec 2 |
@@ -180,11 +180,8 @@ Last updated Dec 12, 2026.
 | Optiver | ~~2027 Shanghai Machine Learning Engineer Summer Internship~~ | Shanghai, China | Closed | Nov 21 |
 | Schonfeld | ~~2027 Data Science Intern~~ | New York, NY | Closed | Nov 21 |
 | Muon Space | ~~Security Engineering Intern \(Summer 2027\)~~ | Mountain View, CA | Closed | Nov 21 |
-| OneApp | ~~AI Research Intern~~ | Remote \(United States\) | Closed | Nov 21 |
-| IMC Trading | ~~Hardware Machine Learning PhD Research Internship~~ | Chicago | Closed | Nov 21 |
 | Sezzle | ~~Fraud Operations Intern~~ | Türkiye | Closed | Nov 20 |
 | Sezzle | ~~Fraud Operations Intern \(Estágio em Prevenção a Fraudes\)~~ | Brazil | Closed | Nov 20 |
 | Lucid Motors | ~~Product Security Engineering Intern, Summer 2027~~ | Newark, CA | Closed | Nov 20 |
-| Sezzle | ~~Fraud \& Disputes Intern~~ | Peru \+4 more | Closed | Nov 20 |
 
 Built from the public list at https://infosecjobs.io/lists/internships.json.
