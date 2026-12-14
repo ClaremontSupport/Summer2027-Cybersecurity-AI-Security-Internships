@@ -4,7 +4,7 @@ Cybersecurity and AI security internships and co-ops for summer 2027, updated ev
 
 Looking for full-time jobs out of school? See [New Grad 2027 Cybersecurity and AI Security Jobs](https://github.com/ClaremontSupport/New-Grad-2027-Cybersecurity-AI-Security).
 
-Last updated Dec 13, 2026.
+Last updated Dec 14, 2026.
 
 | Company | Job | Location | Apply | Date posted |
 | --- | --- | --- | --- | --- |
@@ -178,8 +178,6 @@ Last updated Dec 13, 2026.
 | Prosus | ~~ML Engineering Intern – LLM Research \& Development~~ | Amsterdam | Closed | Nov 21 |
 | Prosus | ~~\(MSc/PhD\) AI Research Intern – LLMs, Causal Inference \& Decision Making~~ | Amsterdam | Closed | Nov 21 |
 | Optiver | ~~2027 Shanghai Machine Learning Engineer Summer Internship~~ | Shanghai, China | Closed | Nov 21 |
-| Schonfeld | ~~2027 Data Science Intern~~ | New York, NY | Closed | Nov 21 |
-| Muon Space | ~~Security Engineering Intern \(Summer 2027\)~~ | Mountain View, CA | Closed | Nov 21 |
 | Sezzle | ~~Fraud Operations Intern~~ | Türkiye | Closed | Nov 20 |
 | Sezzle | ~~Fraud Operations Intern \(Estágio em Prevenção a Fraudes\)~~ | Brazil | Closed | Nov 20 |
 | Lucid Motors | ~~Product Security Engineering Intern, Summer 2027~~ | Newark, CA | Closed | Nov 20 |
