@@ -2,7 +2,7 @@
 
 Cybersecurity and AI security internships and co-ops for summer 2027, updated every day from [infosecjobs.io](https://infosecjobs.io/internships). Each link opens the job on infosecjobs.io with the employer’s own apply link. Newest first. A job that closes stays here struck through for a few days.
 
-Looking for full-time jobs out of school? See [New Grad 2027 Cybersecurity and AI Security Jobs](https://github.com/ClaremontSupport/New-Grad-2027-Cybersecurity-AI-Security).
+Looking for full-time jobs out of school? See [New Grad 2027 Cybersecurity and AI Security Jobs](https://github.com/infosecjobsio/New-Grad-2027-Cybersecurity-AI-Security).
 
 Last updated Dec 15, 2026.
 

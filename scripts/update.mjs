@@ -19,14 +19,14 @@ export const LISTS = Object.freeze({
     intro:
       'Cybersecurity and AI security internships and co-ops for summer 2027, updated every day from [infosecjobs.io](https://infosecjobs.io/internships). Each link opens the job on infosecjobs.io with the employer’s own apply link. Newest first. A job that closes stays here struck through for a few days.',
     keep: j => !(OTHER_SEASON.test(j.title) && !SUMMER.test(j.title)),
-    sibling: '[New Grad 2027 Cybersecurity and AI Security Jobs](https://github.com/ClaremontSupport/New-Grad-2027-Cybersecurity-AI-Security)',
+    sibling: '[New Grad 2027 Cybersecurity and AI Security Jobs](https://github.com/infosecjobsio/New-Grad-2027-Cybersecurity-AI-Security)',
   },
   'new-grad': {
     title: 'New Grad 2027 Cybersecurity and AI Security Jobs',
     intro:
       'Cybersecurity and AI security jobs open to new grads and early career hires, updated every day from [infosecjobs.io](https://infosecjobs.io/entry-level/new-grad). Each link opens the job on infosecjobs.io with the employer’s own apply link. Newest first. A job that closes stays here struck through for a few days.',
     keep: () => true,
-    sibling: '[Summer 2027 Cybersecurity and AI Security Internships](https://github.com/ClaremontSupport/Summer2027-Cybersecurity-AI-Security-Internships)',
+    sibling: '[Summer 2027 Cybersecurity and AI Security Internships](https://github.com/infosecjobsio/Summer2027-Cybersecurity-AI-Security-Internships)',
   },
 });
 
