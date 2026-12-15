@@ -1,14 +1,5 @@
 [
  {
-  "id": "ai-research-intern-bs-ms-at-atoms-1445d5",
-  "company": "Atoms",
-  "title": "AI Research Intern (BS/MS)",
-  "location": "Mountain View, CA",
-  "url": "https://infosecjobs.io/jobs/ai-research-intern-bs-ms-at-atoms-1445d5",
-  "posted": "2026-12-11",
-  "closed": null
- },
- {
   "id": "ai-research-intern-phd-at-atoms-c8b370",
   "company": "Atoms",
   "title": "AI Research Intern (PhD)",
@@ -41,6 +32,15 @@
   "title": "SOC AI Cybersecurity Intern",
   "location": "United States",
   "url": "https://infosecjobs.io/jobs/soc-ai-cybersecurity-intern-at-saic-24cabf",
+  "posted": "2026-12-11",
+  "closed": null
+ },
+ {
+  "id": "intern-software-engineer-enterprise-ai-at-planet-f53836",
+  "company": "Planet",
+  "title": "Intern, Software Engineer – Enterprise AI",
+  "location": "San Francisco, CA",
+  "url": "https://infosecjobs.io/jobs/intern-software-engineer-enterprise-ai-at-planet-f53836",
   "posted": "2026-12-11",
   "closed": null
  },
@@ -306,15 +306,6 @@
   "closed": null
  },
  {
-  "id": "research-intern-inference-summer-2027-at-together-ai-cf5242",
-  "company": "Together AI",
-  "title": "Research Intern, Inference (Summer 2027)",
-  "location": "San Francisco",
-  "url": "https://infosecjobs.io/jobs/research-intern-inference-summer-2027-at-together-ai-cf5242",
-  "posted": "2026-12-07",
-  "closed": null
- },
- {
   "id": "ai-developer-intern-finance-at-terrapower-2b9a46",
   "company": "TerraPower",
   "title": "AI Developer Intern – Finance",
@@ -365,15 +356,6 @@
   "title": "Software Engineer Intern – Machine Learning (Summer 2027), Early Career",
   "location": "San Francisco, CA",
   "url": "https://infosecjobs.io/jobs/software-engineer-intern-machine-learning-summer-2027-early-career-at-affirm-273487",
-  "posted": "2026-12-02",
-  "closed": null
- },
- {
-  "id": "software-engineering-internship-ci-ai-security-engineering-factory-at-pennylane-90d20c",
-  "company": "Pennylane",
-  "title": "Software Engineering Internship (CI, AI Security & Engineering Factory)",
-  "location": "Paris offices +2 more",
-  "url": "https://infosecjobs.io/jobs/software-engineering-internship-ci-ai-security-engineering-factory-at-pennylane-90d20c",
   "posted": "2026-12-02",
   "closed": null
  },
@@ -603,11 +585,11 @@
   "closed": null
  },
  {
-  "id": "2027-internship-security-engineer-at-qube-research-technologies-fb6fba",
-  "company": "Qube Research & Technologies",
-  "title": "2027 Internship – Security Engineer",
-  "location": "London, Paris, NY",
-  "url": "https://infosecjobs.io/jobs/2027-internship-security-engineer-at-qube-research-technologies-fb6fba",
+  "id": "2027-launch-program-data-science-intern-at-red-ventures-2ba3a2",
+  "company": "Red Ventures",
+  "title": "2027 Launch Program: Data Science Intern",
+  "location": "Charlotte, NC",
+  "url": "https://infosecjobs.io/jobs/2027-launch-program-data-science-intern-at-red-ventures-2ba3a2",
   "posted": "2026-11-21",
   "closed": null
  },
@@ -617,6 +599,24 @@
   "title": "2027 Launch Program: Data Science Intern – RVPR",
   "location": "San Juan, PR",
   "url": "https://infosecjobs.io/jobs/2027-launch-program-data-science-intern-rvpr-at-red-ventures-6fdc61",
+  "posted": "2026-11-21",
+  "closed": null
+ },
+ {
+  "id": "2027-internship-security-engineer-at-qube-research-technologies-fb6fba",
+  "company": "Qube Research & Technologies",
+  "title": "2027 Internship – Security Engineer",
+  "location": "London, Paris",
+  "url": "https://infosecjobs.io/jobs/2027-internship-security-engineer-at-qube-research-technologies-fb6fba",
+  "posted": "2026-11-21",
+  "closed": null
+ },
+ {
+  "id": "2027-internship-security-engineer-at-qube-research-technologies-a88587",
+  "company": "Qube Research & Technologies",
+  "title": "2027 – Internship, Security Engineer",
+  "location": "Hong Kong",
+  "url": "https://infosecjobs.io/jobs/2027-internship-security-engineer-at-qube-research-technologies-a88587",
   "posted": "2026-11-21",
   "closed": null
  },
@@ -963,15 +963,6 @@
   "closed": null
  },
  {
-  "id": "2027-internship-onboard-infrastructure-engineer-ml-inference-at-bedrock-robotics-7c524c",
-  "company": "Bedrock Robotics",
-  "title": "2027 Internship Onboard Infrastructure Engineer, ML Inference",
-  "location": "San Francisco, CA",
-  "url": "https://infosecjobs.io/jobs/2027-internship-onboard-infrastructure-engineer-ml-inference-at-bedrock-robotics-7c524c",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
   "id": "2027-internship-behavior-machine-learning-engineer-world-models-at-bedrock-robotics-62e3b9",
   "company": "Bedrock Robotics",
   "title": "2027 Internship Behavior Machine Learning Engineer, World Models",
@@ -1314,11 +1305,11 @@
   "closed": null
  },
  {
-  "id": "cloud-security-intern-at-tanium-d59ad1",
+  "id": "security-engineering-intern-at-tanium-d59ad1",
   "company": "Tanium",
-  "title": "Cloud Security Intern",
+  "title": "Security Engineering Intern",
   "location": "Durham, NC (Hybrid)",
-  "url": "https://infosecjobs.io/jobs/cloud-security-intern-at-tanium-d59ad1",
+  "url": "https://infosecjobs.io/jobs/security-engineering-intern-at-tanium-d59ad1",
   "posted": "2026-11-20",
   "closed": null
  },
@@ -1386,6 +1377,15 @@
   "closed": null
  },
  {
+  "id": "ai-research-intern-bs-ms-at-atoms-1445d5",
+  "company": "Atoms",
+  "title": "AI Research Intern (BS/MS)",
+  "location": "Mountain View, CA",
+  "url": "https://infosecjobs.io/jobs/ai-research-intern-bs-ms-at-atoms-1445d5",
+  "posted": "2026-12-11",
+  "closed": "2026-12-15"
+ },
+ {
   "id": "threat-analyst-intern-at-sophos-c01c21",
   "company": "Sophos",
   "title": "Threat Analyst Intern",
@@ -1395,13 +1395,13 @@
   "closed": "2026-12-13"
  },
  {
-  "id": "intern-software-engineer-enterprise-ai-at-planet-f53836",
-  "company": "Planet",
-  "title": "Intern, Software Engineer – Enterprise AI",
-  "location": "San Francisco, CA",
-  "url": "https://infosecjobs.io/jobs/intern-software-engineer-enterprise-ai-at-planet-f53836",
-  "posted": "2026-12-11",
-  "closed": "2026-12-13"
+  "id": "research-intern-inference-summer-2027-at-together-ai-cf5242",
+  "company": "Together AI",
+  "title": "Research Intern, Inference (Summer 2027)",
+  "location": "San Francisco",
+  "url": "https://infosecjobs.io/jobs/research-intern-inference-summer-2027-at-together-ai-cf5242",
+  "posted": "2026-12-07",
+  "closed": "2026-12-15"
  },
  {
   "id": "machine-learning-engineer-intern-radar-processing-at-harmattan-ai-cdf4b2",
@@ -1422,6 +1422,15 @@
   "closed": "2026-12-11"
  },
  {
+  "id": "software-engineering-internship-ci-ai-security-engineering-factory-at-pennylane-90d20c",
+  "company": "Pennylane",
+  "title": "Software Engineering Internship (CI, AI Security & Engineering Factory)",
+  "location": "Paris offices +2 more",
+  "url": "https://infosecjobs.io/jobs/software-engineering-internship-ci-ai-security-engineering-factory-at-pennylane-90d20c",
+  "posted": "2026-12-02",
+  "closed": "2026-12-15"
+ },
+ {
   "id": "information-security-intern-at-ensco-8f9748",
   "company": "ENSCO",
   "title": "Information Security Intern",
@@ -1440,20 +1449,20 @@
   "closed": "2026-12-11"
  },
  {
+  "id": "2027-internship-onboard-infrastructure-engineer-ml-inference-at-bedrock-robotics-7c524c",
+  "company": "Bedrock Robotics",
+  "title": "2027 Internship Onboard Infrastructure Engineer, ML Inference",
+  "location": "San Francisco, CA",
+  "url": "https://infosecjobs.io/jobs/2027-internship-onboard-infrastructure-engineer-ml-inference-at-bedrock-robotics-7c524c",
+  "posted": "2026-11-21",
+  "closed": "2026-12-15"
+ },
+ {
   "id": "summer-2027-ai-applied-research-intern-at-the-nuclear-company-c2e0ba",
   "company": "The Nuclear Company",
   "title": "Summer 2027 AI Applied Research Intern",
   "location": "Washington, DC",
   "url": "https://infosecjobs.io/jobs/summer-2027-ai-applied-research-intern-at-the-nuclear-company-c2e0ba",
-  "posted": "2026-11-21",
-  "closed": "2026-12-12"
- },
- {
-  "id": "2027-internship-security-engineer-at-qube-research-technologies-a88587",
-  "company": "Qube Research & Technologies",
-  "title": "2027 – Internship, Security Engineer",
-  "location": "Hong Kong",
-  "url": "https://infosecjobs.io/jobs/2027-internship-security-engineer-at-qube-research-technologies-a88587",
   "posted": "2026-11-21",
   "closed": "2026-12-12"
  },
@@ -1503,57 +1512,12 @@
   "closed": "2026-12-11"
  },
  {
-  "id": "ml-engineering-intern-llm-research-development-at-prosus-d2a023",
-  "company": "Prosus",
-  "title": "ML Engineering Intern – LLM Research & Development",
-  "location": "Amsterdam",
-  "url": "https://infosecjobs.io/jobs/ml-engineering-intern-llm-research-development-at-prosus-d2a023",
-  "posted": "2026-11-21",
-  "closed": "2026-12-10"
- },
- {
-  "id": "msc-phd-ai-research-intern-llms-causal-inference-decision-making-at-prosus-29e866",
-  "company": "Prosus",
-  "title": "(MSc/PhD) AI Research Intern – LLMs, Causal Inference & Decision Making",
-  "location": "Amsterdam",
-  "url": "https://infosecjobs.io/jobs/msc-phd-ai-research-intern-llms-causal-inference-decision-making-at-prosus-29e866",
-  "posted": "2026-11-21",
-  "closed": "2026-12-10"
- },
- {
-  "id": "2027-shanghai-machine-learning-engineer-summer-internship-at-optiver-bb0c01",
-  "company": "Optiver",
-  "title": "2027 Shanghai Machine Learning Engineer Summer Internship",
-  "location": "Shanghai, China",
-  "url": "https://infosecjobs.io/jobs/2027-shanghai-machine-learning-engineer-summer-internship-at-optiver-bb0c01",
-  "posted": "2026-11-21",
-  "closed": "2026-12-10"
- },
- {
-  "id": "fraud-operations-intern-at-sezzle-28905b",
-  "company": "Sezzle",
-  "title": "Fraud Operations Intern",
-  "location": "Türkiye",
-  "url": "https://infosecjobs.io/jobs/fraud-operations-intern-at-sezzle-28905b",
+  "id": "cloud-security-intern-at-tanium-d59ad1",
+  "company": "Tanium",
+  "title": "Cloud Security Intern",
+  "location": "Durham, NC (Hybrid)",
+  "url": "https://infosecjobs.io/jobs/cloud-security-intern-at-tanium-d59ad1",
   "posted": "2026-11-20",
-  "closed": "2026-12-10"
- },
- {
-  "id": "fraud-operations-intern-esta-gio-em-prevenc-a-o-a-fraudes-at-sezzle-1463b4",
-  "company": "Sezzle",
-  "title": "Fraud Operations Intern (Estágio em Prevenção a Fraudes)",
-  "location": "Brazil",
-  "url": "https://infosecjobs.io/jobs/fraud-operations-intern-esta-gio-em-prevenc-a-o-a-fraudes-at-sezzle-1463b4",
-  "posted": "2026-11-20",
-  "closed": "2026-12-10"
- },
- {
-  "id": "product-security-engineering-intern-summer-2027-at-lucid-motors-07b8bb",
-  "company": "Lucid Motors",
-  "title": "Product Security Engineering Intern, Summer 2027",
-  "location": "Newark, CA",
-  "url": "https://infosecjobs.io/jobs/product-security-engineering-intern-summer-2027-at-lucid-motors-07b8bb",
-  "posted": "2026-11-20",
-  "closed": "2026-12-10"
+  "closed": "2026-12-15"
  }
 ]
