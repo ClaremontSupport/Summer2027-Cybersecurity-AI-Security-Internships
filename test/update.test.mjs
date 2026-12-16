@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { cell, cleanRows, merge, readme, LISTS, CLOSED_KEEP_DAYS } from '../scripts/update.mjs';
+import { applyLink, cell, cleanRows, merge, readme, LISTS, CLOSED_KEEP_DAYS } from '../scripts/update.mjs';
 
 const row = (id, posted, extra = {}) => ({ id, company: `Co ${id}`, title: `Security Intern ${id}`, location: 'Remote', url: `https://infosecjobs.io/jobs/${id}`, posted, ...extra });
 
@@ -39,4 +39,9 @@ test('README has the table, a closed mark, and no totals or em dashes', () => {
   assert.doesNotMatch(md, /—/);
   assert.doesNotMatch(md, /\b\d+ (?:jobs|internships|openings|roles|listings)\b/i);
   for (const L of Object.values(LISTS)) assert.doesNotMatch(L.title, /,/);
+});
+
+test('apply links are the short GitHub list links, never long tagged ones', () => {
+  assert.equal(applyLink({ id: 'soc-intern-at-acme-2c1abf', url: 'https://infosecjobs.io/jobs/soc-intern-at-acme-2c1abf' }), 'https://infosecjobs.io/j/2c1abf/gh');
+  assert.equal(applyLink({ id: 'no-code-here', url: 'https://infosecjobs.io/jobs/no-code-here' }), 'https://infosecjobs.io/jobs/no-code-here');
 });

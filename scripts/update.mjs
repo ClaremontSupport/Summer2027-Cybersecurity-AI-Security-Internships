@@ -67,6 +67,16 @@ export function merge(prev, rows, today) {
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const day = d => (d && DATE.test(d) ? `${MONTHS[Number(d.slice(5, 7)) - 1]} ${Number(d.slice(8, 10))}` : ' ');
 
+/**
+ * A row's Apply link: the site's short job link (https://infosecjobs.io/j/<code>/gh), which adds the GitHub list
+ * tags on the server, so no long tagged link shows anywhere. A job id without the six-character code keeps the
+ * plain job page link.
+ */
+export function applyLink(r) {
+  const code = /-([0-9a-f]{6})$/.exec(String(r?.id ?? ''))?.[1];
+  return code ? `${BASE}/j/${code}/gh` : r.url;
+}
+
 /** The README: title, intro, the table. No totals anywhere. */
 export function readme(list, state, today) {
   const L = LISTS[list];
@@ -84,7 +94,7 @@ export function readme(list, state, today) {
   ];
   for (const r of state) {
     const job = r.closed ? `~~${cell(r.title, 200)}~~` : cell(r.title, 200);
-    const apply = r.closed ? 'Closed' : `[Apply](${r.url}?utm_source=github&utm_medium=list&utm_campaign=${list})`;
+    const apply = r.closed ? 'Closed' : `[Apply](${applyLink(r)})`;
     lines.push(`| ${cell(r.company)} | ${job} | ${cell(r.location)} | ${apply} | ${day(r.posted)} |`);
   }
   if (!state.length) lines.push('| No open jobs right now | | | | |');
