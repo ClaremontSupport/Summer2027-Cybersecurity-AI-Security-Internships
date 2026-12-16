@@ -1,5 +1,14 @@
 [
  {
+  "id": "intern-safety-and-security-summer-2027-at-allegiant-air-0d2505",
+  "company": "Allegiant Air",
+  "title": "Intern, Safety and Security – Summer 2027",
+  "location": "Las Vegas, NV",
+  "url": "https://infosecjobs.io/jobs/intern-safety-and-security-summer-2027-at-allegiant-air-0d2505",
+  "posted": "2026-12-16",
+  "closed": null
+ },
+ {
   "id": "machine-learning-engineer-phd-intern-at-instacart-88f4ca",
   "company": "Instacart",
   "title": "Machine Learning Engineer, PhD Intern",
@@ -261,15 +270,6 @@
   "closed": null
  },
  {
-  "id": "research-scientist-intern-reward-models-reinforcement-learning-at-wayve-9c34c5",
-  "company": "Wayve",
-  "title": "Research Scientist Intern – Reward Models & Reinforcement Learning",
-  "location": "London, United Kingdom",
-  "url": "https://infosecjobs.io/jobs/research-scientist-intern-reward-models-reinforcement-learning-at-wayve-9c34c5",
-  "posted": "2026-12-08",
-  "closed": null
- },
- {
   "id": "2027-internship-data-scientist-at-qube-research-technologies-f73d36",
   "company": "Qube Research & Technologies",
   "title": "2027 – Internship, Data Scientist",
@@ -513,15 +513,6 @@
   "closed": null
  },
  {
-  "id": "research-intern-ai-security-at-exponential-d1ebca",
-  "company": "Exponential",
-  "title": "Research Intern – AI Security",
-  "location": "Tübingen",
-  "url": "https://infosecjobs.io/jobs/research-intern-ai-security-at-exponential-d1ebca",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
   "id": "security-research-intern-2027-masters-phd-at-cylake-135609",
   "company": "Cylake",
   "title": "Security Research Intern (2027 Masters/PhD)",
@@ -536,6 +527,15 @@
   "title": "DevSecOps Engineer – Final year Internship – Stage PFE",
   "location": "Paris Office",
   "url": "https://infosecjobs.io/jobs/devsecops-engineer-final-year-internship-stage-pfe-at-escape-d14068",
+  "posted": "2026-11-21",
+  "closed": null
+ },
+ {
+  "id": "research-intern-ai-security-at-exponential-d1ebca",
+  "company": "Exponential",
+  "title": "Research Intern – AI Security",
+  "location": "Tübingen +2 more",
+  "url": "https://infosecjobs.io/jobs/research-intern-ai-security-at-exponential-d1ebca",
   "posted": "2026-11-21",
   "closed": null
  },
@@ -1035,15 +1035,6 @@
   "closed": null
  },
  {
-  "id": "2027-summer-intern-ms-phd-software-engineer-simulation-evaluation-ml-m-at-waymo-c2e9bf",
-  "company": "Waymo",
-  "title": "2027 Summer Intern, MS/PhD, Software Engineer, Simulation Evaluation ML Model",
-  "location": "Mountain View, CA",
-  "url": "https://infosecjobs.io/jobs/2027-summer-intern-ms-phd-software-engineer-simulation-evaluation-ml-m-at-waymo-c2e9bf",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
   "id": "phd-machine-learning-engineer-intern-at-stripe-c12ac5",
   "company": "Stripe",
   "title": "PhD Machine Learning Engineer, Intern",
@@ -1377,6 +1368,15 @@
   "closed": "2026-12-13"
  },
  {
+  "id": "research-scientist-intern-reward-models-reinforcement-learning-at-wayve-9c34c5",
+  "company": "Wayve",
+  "title": "Research Scientist Intern – Reward Models & Reinforcement Learning",
+  "location": "London, United Kingdom",
+  "url": "https://infosecjobs.io/jobs/research-scientist-intern-reward-models-reinforcement-learning-at-wayve-9c34c5",
+  "posted": "2026-12-08",
+  "closed": "2026-12-16"
+ },
+ {
   "id": "ai-scientist-intern-at-grvty-f76926",
   "company": "GRVTY",
   "title": "AI Scientist Intern",
@@ -1420,6 +1420,15 @@
   "url": "https://infosecjobs.io/jobs/software-engineering-internship-ci-ai-security-engineering-factory-at-pennylane-90d20c",
   "posted": "2026-12-02",
   "closed": "2026-12-15"
+ },
+ {
+  "id": "2027-summer-intern-ms-phd-software-engineer-simulation-evaluation-ml-m-at-waymo-c2e9bf",
+  "company": "Waymo",
+  "title": "2027 Summer Intern, MS/PhD, Software Engineer, Simulation Evaluation ML Model",
+  "location": "Mountain View, CA",
+  "url": "https://infosecjobs.io/jobs/2027-summer-intern-ms-phd-software-engineer-simulation-evaluation-ml-m-at-waymo-c2e9bf",
+  "posted": "2026-11-21",
+  "closed": "2026-12-16"
  },
  {
   "id": "2027-internship-onboard-infrastructure-engineer-ml-inference-at-bedrock-robotics-7c524c",
