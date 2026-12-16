@@ -1,5 +1,14 @@
 [
  {
+  "id": "machine-learning-engineer-phd-intern-at-instacart-88f4ca",
+  "company": "Instacart",
+  "title": "Machine Learning Engineer, PhD Intern",
+  "location": "Remote (United States)",
+  "url": "https://infosecjobs.io/jobs/machine-learning-engineer-phd-intern-at-instacart-88f4ca",
+  "posted": "2026-12-15",
+  "closed": null
+ },
+ {
   "id": "ai-research-intern-phd-at-atoms-c8b370",
   "company": "Atoms",
   "title": "AI Research Intern (PhD)",
@@ -279,15 +288,6 @@
   "closed": null
  },
  {
-  "id": "ai-scientist-intern-at-grvty-f76926",
-  "company": "GRVTY",
-  "title": "AI Scientist Intern",
-  "location": "Cambridge, MA",
-  "url": "https://infosecjobs.io/jobs/ai-scientist-intern-at-grvty-f76926",
-  "posted": "2026-12-07",
-  "closed": null
- },
- {
   "id": "software-engineer-intern-ai-enablement-usa-at-pinterest-655aa4",
   "company": "Pinterest",
   "title": "Software Engineer Intern, AI Enablement (USA)",
@@ -303,24 +303,6 @@
   "location": "New York, NY",
   "url": "https://infosecjobs.io/jobs/data-governance-engineering-and-analytics-summer-2027-intern-at-icapital-8cc004",
   "posted": "2026-12-07",
-  "closed": null
- },
- {
-  "id": "ai-developer-intern-finance-at-terrapower-2b9a46",
-  "company": "TerraPower",
-  "title": "AI Developer Intern – Finance",
-  "location": "Bellevue, WA",
-  "url": "https://infosecjobs.io/jobs/ai-developer-intern-finance-at-terrapower-2b9a46",
-  "posted": "2026-12-04",
-  "closed": null
- },
- {
-  "id": "ai-developer-intern-hr-technology-workforce-intelligence-at-terrapower-e857e2",
-  "company": "TerraPower",
-  "title": "AI Developer Intern – HR Technology & Workforce Intelligence",
-  "location": "Bellevue, WA",
-  "url": "https://infosecjobs.io/jobs/ai-developer-intern-hr-technology-workforce-intelligence-at-terrapower-e857e2",
-  "posted": "2026-12-04",
   "closed": null
  },
  {
@@ -936,6 +918,15 @@
   "closed": null
  },
  {
+  "id": "machine-learning-engineer-intern-computer-vision-at-harmattan-ai-e1c6fe",
+  "company": "Harmattan AI",
+  "title": "Machine Learning Engineer Intern – Computer Vision",
+  "location": "Lausanne",
+  "url": "https://infosecjobs.io/jobs/machine-learning-engineer-intern-computer-vision-at-harmattan-ai-e1c6fe",
+  "posted": "2026-11-21",
+  "closed": null
+ },
+ {
   "id": "2027-internship-behavior-ml-engineer-learned-manipulation-policies-at-bedrock-robotics-f673be",
   "company": "Bedrock Robotics",
   "title": "2027 Internship Behavior ML Engineer, Learned Manipulation Policies",
@@ -1350,15 +1341,6 @@
   "closed": null
  },
  {
-  "id": "internal-audit-analytics-intern-at-coinbase-1fd13b",
-  "company": "Coinbase",
-  "title": "Internal Audit Analytics Intern",
-  "location": "Hybrid – New York, NY",
-  "url": "https://infosecjobs.io/jobs/internal-audit-analytics-intern-at-coinbase-1fd13b",
-  "posted": "2026-11-20",
-  "closed": null
- },
- {
   "id": "internal-audit-intern-at-coinbase-9c1ba8",
   "company": "Coinbase",
   "title": "Internal Audit Intern",
@@ -1395,6 +1377,15 @@
   "closed": "2026-12-13"
  },
  {
+  "id": "ai-scientist-intern-at-grvty-f76926",
+  "company": "GRVTY",
+  "title": "AI Scientist Intern",
+  "location": "Cambridge, MA",
+  "url": "https://infosecjobs.io/jobs/ai-scientist-intern-at-grvty-f76926",
+  "posted": "2026-12-07",
+  "closed": "2026-12-16"
+ },
+ {
   "id": "research-intern-inference-summer-2027-at-together-ai-cf5242",
   "company": "Together AI",
   "title": "Research Intern, Inference (Summer 2027)",
@@ -1404,22 +1395,22 @@
   "closed": "2026-12-15"
  },
  {
-  "id": "machine-learning-engineer-intern-radar-processing-at-harmattan-ai-cdf4b2",
-  "company": "Harmattan AI",
-  "title": "Machine Learning Engineer Intern – Radar Processing",
-  "location": "Paris",
-  "url": "https://infosecjobs.io/jobs/machine-learning-engineer-intern-radar-processing-at-harmattan-ai-cdf4b2",
+  "id": "ai-developer-intern-finance-at-terrapower-2b9a46",
+  "company": "TerraPower",
+  "title": "AI Developer Intern – Finance",
+  "location": "Bellevue, WA",
+  "url": "https://infosecjobs.io/jobs/ai-developer-intern-finance-at-terrapower-2b9a46",
   "posted": "2026-12-04",
-  "closed": "2026-12-11"
+  "closed": "2026-12-16"
  },
  {
-  "id": "machine-learning-engineer-intern-agentic-drones-at-harmattan-ai-7f00b5",
-  "company": "Harmattan AI",
-  "title": "Machine Learning Engineer Intern – Agentic Drones",
-  "location": "Paris",
-  "url": "https://infosecjobs.io/jobs/machine-learning-engineer-intern-agentic-drones-at-harmattan-ai-7f00b5",
-  "posted": "2026-12-03",
-  "closed": "2026-12-11"
+  "id": "ai-developer-intern-hr-technology-workforce-intelligence-at-terrapower-e857e2",
+  "company": "TerraPower",
+  "title": "AI Developer Intern – HR Technology & Workforce Intelligence",
+  "location": "Bellevue, WA",
+  "url": "https://infosecjobs.io/jobs/ai-developer-intern-hr-technology-workforce-intelligence-at-terrapower-e857e2",
+  "posted": "2026-12-04",
+  "closed": "2026-12-16"
  },
  {
   "id": "software-engineering-internship-ci-ai-security-engineering-factory-at-pennylane-90d20c",
@@ -1429,24 +1420,6 @@
   "url": "https://infosecjobs.io/jobs/software-engineering-internship-ci-ai-security-engineering-factory-at-pennylane-90d20c",
   "posted": "2026-12-02",
   "closed": "2026-12-15"
- },
- {
-  "id": "information-security-intern-at-ensco-8f9748",
-  "company": "ENSCO",
-  "title": "Information Security Intern",
-  "location": "Melbourne, FL",
-  "url": "https://infosecjobs.io/jobs/information-security-intern-at-ensco-8f9748",
-  "posted": "2026-12-02",
-  "closed": "2026-12-11"
- },
- {
-  "id": "data-science-intern-summer-2027-at-gofundme-86d2df",
-  "company": "GoFundMe",
-  "title": "Data Science Intern, Summer 2027",
-  "location": "San Francisco, CA",
-  "url": "https://infosecjobs.io/jobs/data-science-intern-summer-2027-at-gofundme-86d2df",
-  "posted": "2026-12-01",
-  "closed": "2026-12-11"
  },
  {
   "id": "2027-internship-onboard-infrastructure-engineer-ml-inference-at-bedrock-robotics-7c524c",
@@ -1503,13 +1476,13 @@
   "closed": "2026-12-12"
  },
  {
-  "id": "2027-cybersecurity-summer-intern-at-gcm-grosvenor-9bef34",
-  "company": "GCM Grosvenor",
-  "title": "2027 Cybersecurity Summer Intern",
-  "location": "Chicago, IL",
-  "url": "https://infosecjobs.io/jobs/2027-cybersecurity-summer-intern-at-gcm-grosvenor-9bef34",
-  "posted": "2026-11-21",
-  "closed": "2026-12-11"
+  "id": "internal-audit-analytics-intern-at-coinbase-1fd13b",
+  "company": "Coinbase",
+  "title": "Internal Audit Analytics Intern",
+  "location": "Hybrid – New York, NY",
+  "url": "https://infosecjobs.io/jobs/internal-audit-analytics-intern-at-coinbase-1fd13b",
+  "posted": "2026-11-20",
+  "closed": "2026-12-16"
  },
  {
   "id": "cloud-security-intern-at-tanium-d59ad1",
