@@ -8,6 +8,8 @@ Last updated Dec 16, 2026.
 
 | Company | Job | Location | Apply | Date posted |
 | --- | --- | --- | --- | --- |
+| TerraPower | AI Developer Intern | Bellevue, WA | [Apply](https://infosecjobs.io/j/6d502b/gh) | Dec 16 |
+| Netradyne | AI Research \& Engineering Intern-1 | San Diego, CA | [Apply](https://infosecjobs.io/j/b00009/gh) | Dec 16 |
 | Allegiant Air | Intern, Safety and Security – Summer 2027 | Las Vegas, NV | [Apply](https://infosecjobs.io/j/0d2505/gh) | Dec 16 |
 | Instacart | Machine Learning Engineer, PhD Intern | Remote \(United States\) | [Apply](https://infosecjobs.io/j/88f4ca/gh) | Dec 15 |
 | Atoms | AI Research Intern \(PhD\) | San Francisco, CA | [Apply](https://infosecjobs.io/j/c8b370/gh) | Dec 11 |
