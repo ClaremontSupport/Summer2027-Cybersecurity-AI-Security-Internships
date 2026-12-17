@@ -4,10 +4,12 @@ Cybersecurity and AI security internships and co-ops for summer 2027, updated ev
 
 Looking for full-time jobs out of school? See [New Grad 2027 Cybersecurity and AI Security Jobs](https://github.com/infosecjobsio/New-Grad-2027-Cybersecurity-AI-Security).
 
-Last updated Dec 16, 2026.
+Last updated Dec 17, 2026.
 
 | Company | Job | Location | Apply | Date posted |
 | --- | --- | --- | --- | --- |
+| Maki | Security Engineer – Final year Intern | Paris | [Apply](https://infosecjobs.io/j/d746c7/gh) | Dec 17 |
+| The New York Times | Cybersecurity Intern | New York, NY | [Apply](https://infosecjobs.io/j/55de7d/gh) | Dec 17 |
 | TerraPower | AI Developer Intern | Bellevue, WA | [Apply](https://infosecjobs.io/j/6d502b/gh) | Dec 16 |
 | Netradyne | AI Research \& Engineering Intern-1 | San Diego, CA | [Apply](https://infosecjobs.io/j/b00009/gh) | Dec 16 |
 | Allegiant Air | Intern, Safety and Security – Summer 2027 | Las Vegas, NV | [Apply](https://infosecjobs.io/j/0d2505/gh) | Dec 16 |
@@ -16,9 +18,9 @@ Last updated Dec 16, 2026.
 | Blue Sky Innovators | DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible | Reston, VA | [Apply](https://infosecjobs.io/j/d2170c/gh) | Dec 11 |
 | Cambridge Consultants | RF Engineering Internship – Defence \& Security – 12 months \(2027 start\) | United Kingdom | [Apply](https://infosecjobs.io/j/62ead0/gh) | Dec 11 |
 | SAIC | SOC AI Cybersecurity Intern | United States | [Apply](https://infosecjobs.io/j/24cabf/gh) | Dec 11 |
+| Sophos | Threat Analyst Intern | India | [Apply](https://infosecjobs.io/j/c01c21/gh) | Dec 11 |
 | Planet | Intern, Software Engineer – Enterprise AI | San Francisco, CA | [Apply](https://infosecjobs.io/j/f53836/gh) | Dec 11 |
 | Celonis | Summernaut Program – AI \& Management Consulting \(Value Engineering\) Summer Intern | New York, US, NY | [Apply](https://infosecjobs.io/j/92af30/gh) | Dec 10 |
-| Salesforce | Summer 2027 Intern – DevOps Engineer – Security \& Government | California – San Francisco \+1 more | [Apply](https://infosecjobs.io/j/65eb9d/gh) | Dec 10 |
 | Plaud | Applied AI Engineer Intern SG | Singapore | [Apply](https://infosecjobs.io/j/b7d39f/gh) | Dec 9 |
 | Navy Federal Credit Union | Summer Associate Internship \(Product Security Engineer\) | Vienna, VA \+1 more | [Apply](https://infosecjobs.io/j/7492ad/gh) | Dec 9 |
 | Navy Federal Credit Union | Summer Associate Internship \(Zero Trust Information Security Analyst\) | Vienna, VA \+1 more | [Apply](https://infosecjobs.io/j/ee1b2b/gh) | Dec 9 |
@@ -28,7 +30,6 @@ Last updated Dec 16, 2026.
 | Navy Federal Credit Union | Summer Associate Internship \(Identity \& Access Management\) | Vienna, VA \+1 more | [Apply](https://infosecjobs.io/j/855580/gh) | Dec 9 |
 | Navy Federal Credit Union | Summer Associate Internship \(Internal Audit – Operational Audit\) | Vienna, VA \+2 more | [Apply](https://infosecjobs.io/j/c82ba3/gh) | Dec 9 |
 | Navy Federal Credit Union | Summer Associate Internship \(Technical Risk Analyst – Security\) | Vienna, VA \+2 more | [Apply](https://infosecjobs.io/j/2c19ad/gh) | Dec 9 |
-| Navy Federal Credit Union | Summer Associate Internship \(Internal Audit – IT Audit\) | Vienna, VA | [Apply](https://infosecjobs.io/j/290fec/gh) | Dec 9 |
 | Navy Federal Credit Union | Summer Associate Internship \(Technical Risk Analyst – Security Regulatory Compliance\) | Vienna, VA \+2 more | [Apply](https://infosecjobs.io/j/d32c37/gh) | Dec 9 |
 | Navy Federal Credit Union | Summer Associate Internship \(Information Security Analyst\) | Vienna, VA | [Apply](https://infosecjobs.io/j/6e8d09/gh) | Dec 9 |
 | Navy Federal Credit Union | Summer Associate Internship \(Security Workflow Engineer\) | Vienna, VA | [Apply](https://infosecjobs.io/j/ab2cb9/gh) | Dec 9 |
@@ -150,7 +151,6 @@ Last updated Dec 16, 2026.
 | Addepar | AI Engineering Intern – Summer 2027 | New York, NY | [Apply](https://infosecjobs.io/j/10c107/gh) | Nov 21 |
 | Mercor | Research Engineer Intern – Environments, Data and Post-Training | San Francisco | [Apply](https://infosecjobs.io/j/f58388/gh) | Nov 21 |
 | Hex | AI Engineer Intern | San Francisco | [Apply](https://infosecjobs.io/j/e80965/gh) | Nov 21 |
-| Mercor | Data Science Intern | San Francisco | [Apply](https://infosecjobs.io/j/5972cc/gh) | Nov 21 |
 | Two Six Technologies | Security Operations Intern | Arlington, VA | [Apply](https://infosecjobs.io/j/196722/gh) | Nov 20 |
 | Varda Space Industries | Cybersecurity Internship – Summer 2027 | El Segundo, CA | [Apply](https://infosecjobs.io/j/4332f7/gh) | Nov 20 |
 | Tanium | Security Engineering Intern | Durham, NC \(Hybrid\) | [Apply](https://infosecjobs.io/j/d59ad1/gh) | Nov 20 |
@@ -161,20 +161,17 @@ Last updated Dec 16, 2026.
 | Coinbase | Internal Audit Intern | Hybrid – New York, NY | [Apply](https://infosecjobs.io/j/9c1ba8/gh) | Nov 20 |
 | Figma | PhD Intern, Security Engineer \(2027\) | San Francisco, CA \+1 more | [Apply](https://infosecjobs.io/j/304f39/gh) | Nov 20 |
 | Atoms | ~~AI Research Intern \(BS/MS\)~~ | Mountain View, CA | Closed | Dec 11 |
-| Sophos | ~~Threat Analyst Intern~~ | India | Closed | Dec 11 |
+| Salesforce | ~~Summer 2027 Intern – DevOps Engineer – Security \& Government~~ | California – San Francisco \+1 more | Closed | Dec 10 |
+| Navy Federal Credit Union | ~~Summer Associate Internship \(Internal Audit – IT Audit\)~~ | Vienna, VA | Closed | Dec 9 |
 | Wayve | ~~Research Scientist Intern – Reward Models \& Reinforcement Learning~~ | London, United Kingdom | Closed | Dec 8 |
 | GRVTY | ~~AI Scientist Intern~~ | Cambridge, MA | Closed | Dec 7 |
 | Together AI | ~~Research Intern, Inference \(Summer 2027\)~~ | San Francisco | Closed | Dec 7 |
 | TerraPower | ~~AI Developer Intern – Finance~~ | Bellevue, WA | Closed | Dec 4 |
 | TerraPower | ~~AI Developer Intern – HR Technology \& Workforce Intelligence~~ | Bellevue, WA | Closed | Dec 4 |
 | Pennylane | ~~Software Engineering Internship \(CI, AI Security \& Engineering Factory\)~~ | Paris offices \+2 more | Closed | Dec 2 |
+| Mercor | ~~Data Science Intern~~ | San Francisco | Closed | Nov 21 |
 | Waymo | ~~2027 Summer Intern, MS/PhD, Software Engineer, Simulation Evaluation ML Model~~ | Mountain View, CA | Closed | Nov 21 |
 | Bedrock Robotics | ~~2027 Internship Onboard Infrastructure Engineer, ML Inference~~ | San Francisco, CA | Closed | Nov 21 |
-| The Nuclear Company | ~~Summer 2027 AI Applied Research Intern~~ | Washington, DC | Closed | Nov 21 |
-| Mom's Meals | ~~Regulatory, Compliance \& Privacy Intern~~ | Ankeny, IA | Closed | Nov 21 |
-| G-P | ~~Product Management Intern – AI \& Analytics~~ | India \(Remote-First\) | Closed | Nov 21 |
-| Atoms | ~~AI Research Intern \(BS/MS\)~~ | Mountain View, CA | Closed | Nov 21 |
-| Atoms | ~~AI Research Intern \(PhD\)~~ | San Francisco, CA | Closed | Nov 21 |
 | Coinbase | ~~Internal Audit Analytics Intern~~ | Hybrid – New York, NY | Closed | Nov 20 |
 | Tanium | ~~Cloud Security Intern~~ | Durham, NC \(Hybrid\) | Closed | Nov 20 |
 

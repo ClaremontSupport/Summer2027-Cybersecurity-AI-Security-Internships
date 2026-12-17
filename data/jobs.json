@@ -1,5 +1,23 @@
 [
  {
+  "id": "security-engineer-final-year-intern-at-maki-d746c7",
+  "company": "Maki",
+  "title": "Security Engineer – Final year Intern",
+  "location": "Paris",
+  "url": "https://infosecjobs.io/jobs/security-engineer-final-year-intern-at-maki-d746c7",
+  "posted": "2026-12-17",
+  "closed": null
+ },
+ {
+  "id": "cybersecurity-intern-at-the-new-york-times-55de7d",
+  "company": "The New York Times",
+  "title": "Cybersecurity Intern",
+  "location": "New York, NY",
+  "url": "https://infosecjobs.io/jobs/cybersecurity-intern-at-the-new-york-times-55de7d",
+  "posted": "2026-12-17",
+  "closed": null
+ },
+ {
   "id": "ai-developer-intern-at-terrapower-6d502b",
   "company": "TerraPower",
   "title": "AI Developer Intern",
@@ -72,6 +90,15 @@
   "closed": null
  },
  {
+  "id": "threat-analyst-intern-at-sophos-c01c21",
+  "company": "Sophos",
+  "title": "Threat Analyst Intern",
+  "location": "India",
+  "url": "https://infosecjobs.io/jobs/threat-analyst-intern-at-sophos-c01c21",
+  "posted": "2026-12-11",
+  "closed": null
+ },
+ {
   "id": "intern-software-engineer-enterprise-ai-at-planet-f53836",
   "company": "Planet",
   "title": "Intern, Software Engineer – Enterprise AI",
@@ -86,15 +113,6 @@
   "title": "Summernaut Program – AI & Management Consulting (Value Engineering) Summer Intern",
   "location": "New York, US, NY",
   "url": "https://infosecjobs.io/jobs/summernaut-program-ai-management-consulting-value-engineering-summer-i-at-celonis-92af30",
-  "posted": "2026-12-10",
-  "closed": null
- },
- {
-  "id": "summer-2027-intern-devops-engineer-security-government-at-salesforce-65eb9d",
-  "company": "Salesforce",
-  "title": "Summer 2027 Intern – DevOps Engineer – Security & Government",
-  "location": "California – San Francisco +1 more",
-  "url": "https://infosecjobs.io/jobs/summer-2027-intern-devops-engineer-security-government-at-salesforce-65eb9d",
   "posted": "2026-12-10",
   "closed": null
  },
@@ -176,15 +194,6 @@
   "title": "Summer Associate Internship (Technical Risk Analyst – Security)",
   "location": "Vienna, VA +2 more",
   "url": "https://infosecjobs.io/jobs/summer-associate-internship-technical-risk-analyst-security-at-navy-federal-credit-union-2c19ad",
-  "posted": "2026-12-09",
-  "closed": null
- },
- {
-  "id": "summer-associate-internship-internal-audit-it-audit-at-navy-federal-credit-union-290fec",
-  "company": "Navy Federal Credit Union",
-  "title": "Summer Associate Internship (Internal Audit – IT Audit)",
-  "location": "Vienna, VA",
-  "url": "https://infosecjobs.io/jobs/summer-associate-internship-internal-audit-it-audit-at-navy-federal-credit-union-290fec",
   "posted": "2026-12-09",
   "closed": null
  },
@@ -1278,15 +1287,6 @@
   "closed": null
  },
  {
-  "id": "data-science-intern-at-mercor-5972cc",
-  "company": "Mercor",
-  "title": "Data Science Intern",
-  "location": "San Francisco",
-  "url": "https://infosecjobs.io/jobs/data-science-intern-at-mercor-5972cc",
-  "posted": "2026-11-21",
-  "closed": null
- },
- {
   "id": "security-operations-intern-at-two-six-technologies-196722",
   "company": "Two Six Technologies",
   "title": "Security Operations Intern",
@@ -1377,13 +1377,22 @@
   "closed": "2026-12-15"
  },
  {
-  "id": "threat-analyst-intern-at-sophos-c01c21",
-  "company": "Sophos",
-  "title": "Threat Analyst Intern",
-  "location": "India",
-  "url": "https://infosecjobs.io/jobs/threat-analyst-intern-at-sophos-c01c21",
-  "posted": "2026-12-11",
-  "closed": "2026-12-13"
+  "id": "summer-2027-intern-devops-engineer-security-government-at-salesforce-65eb9d",
+  "company": "Salesforce",
+  "title": "Summer 2027 Intern – DevOps Engineer – Security & Government",
+  "location": "California – San Francisco +1 more",
+  "url": "https://infosecjobs.io/jobs/summer-2027-intern-devops-engineer-security-government-at-salesforce-65eb9d",
+  "posted": "2026-12-10",
+  "closed": "2026-12-17"
+ },
+ {
+  "id": "summer-associate-internship-internal-audit-it-audit-at-navy-federal-credit-union-290fec",
+  "company": "Navy Federal Credit Union",
+  "title": "Summer Associate Internship (Internal Audit – IT Audit)",
+  "location": "Vienna, VA",
+  "url": "https://infosecjobs.io/jobs/summer-associate-internship-internal-audit-it-audit-at-navy-federal-credit-union-290fec",
+  "posted": "2026-12-09",
+  "closed": "2026-12-17"
  },
  {
   "id": "research-scientist-intern-reward-models-reinforcement-learning-at-wayve-9c34c5",
@@ -1440,6 +1449,15 @@
   "closed": "2026-12-15"
  },
  {
+  "id": "data-science-intern-at-mercor-5972cc",
+  "company": "Mercor",
+  "title": "Data Science Intern",
+  "location": "San Francisco",
+  "url": "https://infosecjobs.io/jobs/data-science-intern-at-mercor-5972cc",
+  "posted": "2026-11-21",
+  "closed": "2026-12-17"
+ },
+ {
   "id": "2027-summer-intern-ms-phd-software-engineer-simulation-evaluation-ml-m-at-waymo-c2e9bf",
   "company": "Waymo",
   "title": "2027 Summer Intern, MS/PhD, Software Engineer, Simulation Evaluation ML Model",
@@ -1456,51 +1474,6 @@
   "url": "https://infosecjobs.io/jobs/2027-internship-onboard-infrastructure-engineer-ml-inference-at-bedrock-robotics-7c524c",
   "posted": "2026-11-21",
   "closed": "2026-12-15"
- },
- {
-  "id": "summer-2027-ai-applied-research-intern-at-the-nuclear-company-c2e0ba",
-  "company": "The Nuclear Company",
-  "title": "Summer 2027 AI Applied Research Intern",
-  "location": "Washington, DC",
-  "url": "https://infosecjobs.io/jobs/summer-2027-ai-applied-research-intern-at-the-nuclear-company-c2e0ba",
-  "posted": "2026-11-21",
-  "closed": "2026-12-12"
- },
- {
-  "id": "regulatory-compliance-privacy-intern-at-mom-s-meals-135ee4",
-  "company": "Mom's Meals",
-  "title": "Regulatory, Compliance & Privacy Intern",
-  "location": "Ankeny, IA",
-  "url": "https://infosecjobs.io/jobs/regulatory-compliance-privacy-intern-at-mom-s-meals-135ee4",
-  "posted": "2026-11-21",
-  "closed": "2026-12-12"
- },
- {
-  "id": "product-management-intern-ai-analytics-at-g-p-6ac632",
-  "company": "G-P",
-  "title": "Product Management Intern – AI & Analytics",
-  "location": "India (Remote-First)",
-  "url": "https://infosecjobs.io/jobs/product-management-intern-ai-analytics-at-g-p-6ac632",
-  "posted": "2026-11-21",
-  "closed": "2026-12-12"
- },
- {
-  "id": "ai-research-intern-bs-ms-at-atoms-e62c72",
-  "company": "Atoms",
-  "title": "AI Research Intern (BS/MS)",
-  "location": "Mountain View, CA",
-  "url": "https://infosecjobs.io/jobs/ai-research-intern-bs-ms-at-atoms-e62c72",
-  "posted": "2026-11-21",
-  "closed": "2026-12-12"
- },
- {
-  "id": "ai-research-intern-phd-at-atoms-5a1f70",
-  "company": "Atoms",
-  "title": "AI Research Intern (PhD)",
-  "location": "San Francisco, CA",
-  "url": "https://infosecjobs.io/jobs/ai-research-intern-phd-at-atoms-5a1f70",
-  "posted": "2026-11-21",
-  "closed": "2026-12-12"
  },
  {
   "id": "internal-audit-analytics-intern-at-coinbase-1fd13b",
